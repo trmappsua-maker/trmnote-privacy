@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for the TRMnote Android application.">
+<title>TRMnote — Privacy Policy</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #202735;
+  --muted: #647084;
+  --accent: #2864d7;
+  --border: #e1e6ed;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #11151c;
+    --surface: #1b222d;
+    --text: #edf1f7;
+    --muted: #a4afc0;
+    --accent: #80aaff;
+    --border: #303b4b;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+main {
+  max-width: 820px;
+  margin: auto;
+  padding: 36px 42px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+header {
+  margin-bottom: 28px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+h1 { margin: 0 0 8px; font-size: 2rem; }
+h2 {
+  margin-top: 30px;
+  font-size: 1.2rem;
+}
+h3 { margin-top: 20px; font-size: 1rem; }
+p, li { font-size: 0.96rem; }
+.meta, .muted { color: var(--muted); }
+a { color: var(--accent); overflow-wrap: anywhere; }
+.lang-switch {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.lang-switch button {
+  padding: 9px 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.lang-switch button.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+.policy[hidden] { display: none; }
+footer {
+  margin-top: 32px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+@media (max-width: 600px) {
+  body { padding: 12px 8px; }
+  main { padding: 24px 18px; border-radius: 12px; }
+  h1 { font-size: 1.65rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>TRMnote</h1>
+    <div class="meta">Privacy Policy / Політика конфіденційності</div>
+  </header>
+
+  <nav class="lang-switch" aria-label="Language">
+    <button id="ukBtn" class="active" type="button" onclick="setLanguage('uk')">Українська</button>
+    <button id="enBtn" type="button" onclick="setLanguage('en')">English</button>
+  </nav>
+
+  <article id="uk" class="policy" lang="uk">
+    <h2>Політика конфіденційності TRMnote</h2>
+    <p class="meta">Дата набрання чинності: 13 грудня 2026 року</p>
+
+    <h2>1. Загальна інформація</h2>
+    <p>TRMnote — застосунок для створення, редагування та організації текстових нотаток. Розробник — TRMApps.</p>
+    <p>Ми поважаємо приватність користувачів. Застосунок призначений для локальної роботи з нотатками та не використовує власний сервер для їх зберігання чи синхронізації.</p>
+
+    <h2>2. Дані, які обробляє застосунок</h2>
+
+    <h3>Нотатки та файли</h3>
+    <p>Вміст нотаток зберігається у текстових файлах у папці, яку користувач самостійно вибирає за допомогою системного механізму Android Storage Access Framework (SAF). Розробник не отримує вміст цих файлів через власний сервер.</p>
+
+    <h3>Налаштування та метадані</h3>
+    <p>Застосунок локально зберігає інформацію, необхідну для роботи його функцій, зокрема налаштування, відомості про папки та закріплені нотатки. Ці дані зберігаються на пристрої користувача.</p>
+
+    <h3>Покупки в застосунку</h3>
+    <p>Для придбання та відновлення функцій TRMnote Pro використовується Google Play Billing. Google Play обробляє платіжні операції відповідно до власних правил. Застосунок отримує інформацію про продукт і стан покупки, а також використовує ідентифікатор покупки для її підтвердження та керування доступом до функцій Pro.</p>
+    <p>TRMnote не отримує реквізити платіжної картки користувача. Докладніше про обробку даних Google: <a href="https://policies.google.com/privacy">Політика конфіденційності Google</a>.</p>
+
+    <h2>3. Передавання даних третім сторонам</h2>
+    <p>TRMnote не має власного сервера, облікових записів користувачів або хмарної синхронізації.</p>
+    <p>Користувач може самостійно ініціювати передавання вмісту нотаток іншим застосункам через стандартні функції Android — наприклад, під час надсилання або поширення тексту. У такому разі дані передаються вибраному користувачем застосунку відповідно до його правил конфіденційності.</p>
+    <p>Для обробки покупок використовується Google Play Billing.</p>
+
+    <h2>4. Реклама та аналітика</h2>
+    <p>У застосунку не передбачено реклами та власних інструментів аналітики поведінки користувачів.</p>
+
+    <h2>5. Зберігання та видалення даних</h2>
+    <p>Нотатки зберігаються у вибраному користувачем місці. Користувач може редагувати та видаляти їх засобами застосунку або файлового менеджера.</p>
+    <p>Локальні налаштування та метадані зберігаються на пристрої. Після видалення застосунку локальні дані застосунку видаляються системою Android. Файли нотаток у вибраній зовнішній папці при цьому можуть залишитися.</p>
+    <p>Користувач самостійно відповідає за створення резервних копій своїх нотаток.</p>
+
+    <h2>6. Захист інформації</h2>
+    <p>Застосунок використовує стандартні механізми Android для локального зберігання даних і доступу до файлів, вибраних користувачем. Розробник не зберігає вміст нотаток на власних серверах.</p>
+
+    <h2>7. Зміни політики</h2>
+    <p>Ця політика може періодично оновлюватися. Актуальна версія буде доступна за цим посиланням.</p>
+
+    <h2>8. Контакт</h2>
+    <p>З питань конфіденційності та обробки даних звертайтеся до розробника:</p>
+    <p><strong>TRMApps</strong><br>
+    Електронна пошта: <a href="mailto:trmappsua@gmail.com">trmappsua@gmail.com</a></p>
+  </article>
+
+  <article id="en" class="policy" lang="en" hidden>
+    <h2>TRMnote Privacy Policy</h2>
+    <p class="meta">Effective date: December 13, 2026</p>
+
+    <h2>1. General Information</h2>
+    <p>TRMnote is an application for creating, editing, and organizing text notes. Developer: TRMApps.</p>
+    <p>We respect users' privacy. The application is designed for local note management and does not use its own server to store or synchronize notes.</p>
+
+    <h2>2. Information Processed by the Application</h2>
+
+    <h3>Notes and Files</h3>
+    <p>Notes are stored as text files in a folder selected by the user through the Android Storage Access Framework (SAF). The developer does not receive the contents of these files through its own server.</p>
+
+    <h3>Settings and Metadata</h3>
+    <p>The application locally stores information required for its features, including settings, folder information, and pinned notes. This information is stored on the user's device.</p>
+
+    <h3>In-App Purchases</h3>
+    <p>TRMnote uses Google Play Billing to purchase and restore TRMnote Pro features. Google Play processes payment transactions according to its own policies. The application receives product and purchase status information and uses a purchase identifier to acknowledge purchases and manage access to Pro features.</p>
+    <p>TRMnote does not receive users' payment card details. For more information about Google's data practices, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>3. Sharing Information with Third Parties</h2>
+    <p>TRMnote does not operate its own server, user accounts, or cloud synchronization.</p>
+    <p>Users may initiate sharing of note contents with other applications through standard Android features, such as sending or sharing text. In this case, data is transferred to the application selected by the user and is subject to that application's privacy policy.</p>
+    <p>Google Play Billing is used to process in-app purchases.</p>
+
+    <h2>4. Advertising and Analytics</h2>
+    <p>The application does not include advertising or its own user-behavior analytics tools.</p>
+
+    <h2>5. Data Storage and Deletion</h2>
+    <p>Notes are stored in the location selected by the user. Users can edit and delete them through the application or a file manager.</p>
+    <p>Local settings and metadata are stored on the device. When the application is uninstalled, the application's local data is removed by Android. Note files stored in the selected external folder may remain.</p>
+    <p>Users are responsible for creating their own backups of notes.</p>
+
+    <h2>6. Information Security</h2>
+    <p>The application uses standard Android mechanisms for local data storage and access to files selected by the user. The developer does not store note contents on its own servers.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>This policy may be updated periodically. The current version will be available at this URL.</p>
+
+    <h2>8. Contact</h2>
+    <p>For questions regarding privacy or data processing, please contact the developer:</p>
+    <p><strong>TRMApps</strong><br>
+    Email: <a href="mailto:trmappsua@gmail.com">trmappsua@gmail.com</a></p>
+  </article>
+
+  <footer>
+    TRMApps · TRMnote
+  </footer>
+</main>
+
+<script>
+function setLanguage(language) {
+  const isUk = language === 'uk';
+  document.getElementById('uk').hidden = !isUk;
+  document.getElementById('en').hidden = isUk;
+  document.getElementById('ukBtn').classList.toggle('active', isUk);
+  document.getElementById('enBtn').classList.toggle('active', !isUk);
+  document.documentElement.lang = language;
+}
+</script>
+</body>
+</html>
